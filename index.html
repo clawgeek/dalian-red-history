@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中国大连革命史 · 红色薪火 百年大连</title>
+<meta name="description" content="中国大连革命史公益宣传站：循着127个红色地名，重走大连这座英雄城市的百年红色历程——中共大连特别支部、福纺纱厂四二七大罢工、大连建新公司、关向应、吴运铎……">
+<link rel="preconnect" href="https://miaoda.feishu.cn">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+/* ===== 设计变量 ===== */
+:root{
+  --red-950:#3d0606;
+  --red-900:#5b0909;
+  --red-800:#7e1010;
+  --red-700:#a31616;
+  --red-600:#c0261f;
+  --gold:#c9a45c;
+  --gold-light:#e6d1a0;
+  --gold-dim:rgba(201,164,92,.4);
+  --paper:#f5efe4;
+  --paper-2:#ede4d3;
+  --paper-3:#fbf7ef;
+  --ink:#1c1814;
+  --ink-2:#51483d;
+  --serif:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  --sans:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  --ease:cubic-bezier(.22,.8,.28,1);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;}
+button{font-family:inherit;}
+a{color:inherit;text-decoration:none;}
+::selection{background:var(--red-700);color:var(--paper);}
+
+.container{width:100%;max-width:1220px;margin:0 auto;padding:0 30px;}
+
+/* 噪点纸纹 */
+.grain::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+
+/* ===== 顶部进度条 ===== */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:320;background:linear-gradient(90deg,var(--gold),#f0dfb8);box-shadow:0 0 12px rgba(201,164,92,.7);}
+
+/* ===== 导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:300;
+  background:rgba(52,6,6,.9);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(201,164,92,.26);
+  transition:background .3s;
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;height:72px;max-width:1320px;margin:0 auto;padding:0 30px;}
+.brand{display:flex;align-items:center;gap:12px;flex:none;}
+.brand-mark{width:34px;height:38px;flex:none;}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;}
+.brand-text b{font-family:var(--serif);font-weight:900;font-size:19px;letter-spacing:.16em;color:var(--paper);}
+.brand-text span{font-size:9px;letter-spacing:.32em;color:var(--gold);margin-top:4px;text-transform:uppercase;}
+.nav-links{display:flex;align-items:center;gap:26px;list-style:none;}
+.nav-links a{position:relative;font-size:14px;letter-spacing:.1em;color:rgba(245,239,228,.72);padding:6px 0;transition:color .25s;white-space:nowrap;}
+.nav-links a::after{content:"";position:absolute;left:50%;bottom:-2px;width:0;height:1px;background:var(--gold);transition:all .3s var(--ease);transform:translateX(-50%);}
+.nav-links a:hover{color:var(--paper);}
+.nav-links a.active{color:var(--gold-light);}
+.nav-links a.active::after{width:100%;}
+.nav-cta{
+  flex:none;font-size:13px;letter-spacing:.12em;color:var(--red-900);background:var(--gold-light);
+  padding:9px 18px;border:1px solid var(--gold-light);cursor:pointer;transition:.25s;
+}
+.nav-cta:hover{background:var(--paper);border-color:var(--paper);}
+
+/* ===== 首屏 ===== */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--red-950);color:var(--paper);}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%;transform:scale(1.06);will-change:transform;filter:saturate(.92) contrast(1.04);}
+.hero-shade{position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(34,4,4,.97) 0%,rgba(48,6,6,.9) 36%,rgba(70,10,10,.52) 68%,rgba(70,10,10,.38) 100%),
+  linear-gradient(180deg,rgba(30,3,3,.65) 0%,rgba(30,3,3,.05) 32%,rgba(30,3,3,.25) 70%,rgba(38,6,6,.96) 100%);}
+.hero-inner{position:relative;z-index:2;width:100%;padding:120px 0 76px;}
+.hero-eyebrow{display:flex;align-items:center;gap:16px;font-size:13px;letter-spacing:.34em;color:var(--gold-light);margin-bottom:34px;}
+.hero-eyebrow::before{content:"";width:46px;height:1px;background:var(--gold);}
+.hero-eyebrow i{font-style:normal;color:rgba(245,239,228,.6);letter-spacing:.2em;}
+.hero-title{position:relative;font-family:var(--serif);font-weight:900;font-size:clamp(64px,11.2vw,152px);line-height:.98;letter-spacing:.02em;margin-left:-.03em;}
+.hero-title .l1{display:block;color:var(--paper);text-shadow:0 10px 40px rgba(0,0,0,.35);}
+.hero-title .l2{display:block;background:linear-gradient(100deg,#f3e3ba 10%,var(--gold) 45%,#f7e9c6 78%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero-seal{
+  position:absolute;left:min(56vw,640px);top:10px;width:92px;height:92px;
+  border:2px solid var(--red-600);background:rgba(192,38,31,.2);color:#f2c9b8;
+  display:grid;grid-template-columns:1fr 1fr;place-items:center;padding:8px;
+  font-family:var(--serif);font-weight:700;font-size:25px;line-height:1;letter-spacing:0;
+  box-shadow:inset 0 0 0 2px rgba(192,38,31,.45);transform:rotate(4deg);
+}
+.hero-sub{margin-top:36px;max-width:600px;font-size:17px;line-height:1.95;color:rgba(245,239,228,.82);font-weight:300;letter-spacing:.03em;}
+.hero-sub b{color:var(--gold-light);font-weight:500;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:42px;}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 30px;font-size:15px;letter-spacing:.14em;cursor:pointer;border:1px solid transparent;transition:.3s var(--ease);}
+.btn-gold{background:var(--gold-light);color:var(--red-950);border-color:var(--gold-light);font-weight:500;}
+.btn-gold:hover{background:var(--paper);border-color:var(--paper);transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.3);}
+.btn-ghost{background:transparent;color:var(--paper);border-color:rgba(245,239,228,.4);}
+.btn-ghost:hover{border-color:var(--gold-light);color:var(--gold-light);transform:translateY(-2px);}
+.btn .arr{transition:transform .3s;}
+.btn:hover .arr{transform:translateX(4px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  margin-top:64px;border-top:1px solid rgba(201,164,92,.32);max-width:900px;
+}
+.hs{padding:22px 24px 0 0;position:relative;}
+.hs + .hs{padding-left:26px;}
+.hs + .hs::before{content:"";position:absolute;left:0;top:24px;bottom:2px;width:1px;background:rgba(201,164,92,.28);}
+.hs-num{font-family:var(--serif);font-weight:900;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--gold-light);}
+.hs-num small{font-family:var(--sans);font-weight:400;font-size:14px;color:rgba(245,239,228,.7);margin-left:4px;letter-spacing:.06em;}
+.hs-label{font-size:12.5px;letter-spacing:.16em;color:rgba(245,239,228,.62);margin-top:10px;}
+.hero-rail{
+  position:absolute;right:34px;bottom:130px;z-index:2;writing-mode:vertical-rl;
+  font-size:11px;letter-spacing:.46em;color:rgba(201,164,92,.78);display:flex;align-items:center;gap:16px;
+}
+.hero-rail::after{content:"";width:1px;height:64px;background:linear-gradient(var(--gold),transparent);}
+.hero-scroll{position:absolute;left:50%;bottom:22px;z-index:2;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-size:10px;letter-spacing:.4em;color:rgba(245,239,228,.5);}
+.hero-scroll i{display:block;width:1px;height:34px;background:linear-gradient(var(--gold),transparent);animation:drip 2s infinite;}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ===== 滚动标语带 ===== */
+.ticker{background:var(--red-800);border-top:1px solid rgba(201,164,92,.45);border-bottom:1px solid rgba(201,164,92,.45);overflow:hidden;padding:13px 0;}
+.ticker-track{display:flex;width:max-content;animation:marquee 36s linear infinite;}
+.ticker-track span{flex:none;font-family:var(--serif);font-size:15px;letter-spacing:.24em;color:var(--gold-light);padding:0 28px;white-space:nowrap;}
+.ticker-track em{font-style:normal;color:var(--red-600);margin-right:52px;}
+@keyframes marquee{to{transform:translateX(-50%);}}
+
+/* ===== 通用章节 ===== */
+.section{position:relative;padding:110px 0;scroll-margin-top:84px;}
+.section-dark{background:radial-gradient(1100px 620px at 82% -8%,rgba(192,38,31,.34),transparent 62%),#250606;color:var(--paper);}
+.section-paper2{background:var(--paper-2);}
+.sec-head{display:grid;grid-template-columns:auto 1fr auto;align-items:end;gap:26px;padding-bottom:30px;margin-bottom:54px;border-bottom:1px solid rgba(28,24,20,.16);}
+.sec-num{font-family:var(--serif);font-weight:900;font-size:clamp(54px,6vw,82px);line-height:.86;color:transparent;-webkit-text-stroke:1px rgba(163,22,22,.55);letter-spacing:-.02em;}
+.sec-title .eyebrow{font-size:12.5px;letter-spacing:.3em;color:var(--red-700);margin-bottom:10px;display:flex;align-items:center;gap:10px;}
+.sec-title .eyebrow::before{content:"";width:7px;height:7px;background:var(--red-700);transform:rotate(45deg);}
+.sec-title h2{font-family:var(--serif);font-weight:900;font-size:clamp(32px,4.2vw,54px);line-height:1.15;letter-spacing:.04em;color:var(--ink);}
+.sec-desc{max-width:360px;font-size:14.5px;line-height:1.9;color:var(--ink-2);text-align:right;}
+.section-dark .sec-head{border-bottom-color:rgba(201,164,92,.26);}
+.section-dark .sec-num{-webkit-text-stroke-color:rgba(201,164,92,.6);}
+.section-dark .sec-title .eyebrow{color:var(--gold);}
+.section-dark .sec-title .eyebrow::before{background:var(--gold);}
+.section-dark .sec-title h2{color:var(--paper);}
+.section-dark .sec-desc{color:rgba(245,239,228,.6);}
+
+/* 入场动画 */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  .ticker-track{animation:none;}
+}
+
+/* ===== 01 百年历程 ===== */
+.tl-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:46px;}
+.tl-tab{
+  padding:9px 22px;background:transparent;border:1px solid rgba(28,24,20,.22);color:var(--ink-2);
+  font-size:14px;letter-spacing:.08em;cursor:pointer;transition:.25s;
+}
+.tl-tab small{font-size:11px;opacity:.6;margin-left:6px;letter-spacing:.04em;}
+.tl-tab:hover{border-color:var(--red-700);color:var(--red-700);}
+.tl-tab.active{background:var(--red-800);border-color:var(--red-800);color:var(--paper);}
+.tl{position:relative;}
+.tl::before{content:"";position:absolute;left:130px;top:8px;bottom:20px;width:1px;background:linear-gradient(to bottom,rgba(163,22,22,.05),rgba(163,22,22,.36) 5%,rgba(163,22,22,.36) 95%,rgba(163,22,22,.05));}
+.tl-item{position:relative;display:grid;grid-template-columns:130px 1fr;padding-bottom:34px;}
+.tl-item.hide{display:none;}
+.tl-year{font-family:var(--serif);font-weight:700;font-size:24px;line-height:1.15;color:var(--red-800);text-align:right;padding:2px 26px 0 0;letter-spacing:.01em;}
+.tl-year small{display:block;font-family:var(--sans);font-weight:400;font-size:11px;letter-spacing:.14em;color:var(--ink-2);opacity:.7;margin-top:4px;}
+.tl-dot{position:absolute;left:130px;top:11px;width:11px;height:11px;background:var(--gold);border:2px solid var(--red-700);transform:translateX(-50%) rotate(45deg);z-index:1;}
+.tl-card{
+  margin-left:40px;background:var(--paper-3);border:1px solid rgba(28,24,20,.1);border-left:3px solid var(--red-700);
+  padding:22px 28px 24px;transition:transform .35s var(--ease),box-shadow .35s;
+}
+.tl-card:hover{transform:translateX(6px);box-shadow:0 16px 34px rgba(60,10,10,.09);}
+.tl-tag{display:inline-block;font-size:11.5px;letter-spacing:.14em;color:var(--red-700);border:1px solid rgba(163,22,22,.34);padding:2px 9px;margin-bottom:11px;}
+.tl-card h3{font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.4;margin-bottom:8px;letter-spacing:.02em;}
+.tl-card p{font-size:14.5px;line-height:1.9;color:var(--ink-2);}
+
+/* ===== 02 红色地标 ===== */
+.lm-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:stretch;}
+.lm-map{
+  position:relative;min-height:640px;overflow:hidden;
+  background:linear-gradient(155deg,#5e0a0a 0%,#7e1010 55%,#470707 100%);
+  border:1px solid rgba(201,164,92,.4);color:var(--paper);
+}
+.lm-map-top{position:absolute;top:24px;left:26px;z-index:2;}
+.lm-map-top b{display:block;font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:.16em;color:var(--gold-light);}
+.lm-map-top span{font-size:11px;letter-spacing:.2em;color:rgba(245,239,228,.55);}
+.lm-map-note{position:absolute;right:22px;bottom:16px;z-index:2;font-size:11px;letter-spacing:.14em;color:rgba(245,239,228,.45);}
+.lm-contours{position:absolute;inset:0;width:100%;height:100%;opacity:.5;pointer-events:none;}
+.node{
+  position:absolute;transform:translate(-50%,-50%);z-index:3;background:none;border:none;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;gap:7px;padding:6px 8px;color:rgba(245,239,228,.78);transition:.25s;
+}
+.node .nd{width:9px;height:9px;background:rgba(201,164,92,.55);transform:rotate(45deg);border:1px solid var(--gold-light);transition:.3s;}
+.node .nl{font-size:13px;letter-spacing:.06em;white-space:nowrap;font-weight:400;}
+.node:hover .nd{background:var(--gold-light);transform:rotate(45deg) scale(1.25);}
+.node:hover .nl{color:var(--paper);}
+.node.active .nd{background:var(--gold-light);box-shadow:0 0 0 5px rgba(201,164,92,.22),0 0 18px rgba(230,209,160,.9);transform:rotate(45deg) scale(1.3);}
+.node.active .nl{color:var(--gold-light);font-weight:700;}
+.node.active::before{content:"";position:absolute;top:-10px;left:50%;width:28px;height:28px;transform:translateX(-50%);border:1px solid rgba(201,164,92,.5);border-radius:50%;animation:pulse 2.2s infinite;}
+@keyframes pulse{0%{transform:translateX(-50%) scale(.6);opacity:.9}100%{transform:translateX(-50%) scale(1.5);opacity:0}}
+.lm-detail{background:var(--paper-3);border:1px solid rgba(28,24,20,.1);padding:40px 42px 34px;display:flex;flex-direction:column;}
+.lm-detail-label{font-size:12px;letter-spacing:.26em;color:var(--red-700);display:flex;align-items:center;gap:10px;}
+.lm-detail-label::before{content:"";width:22px;height:1px;background:var(--red-700);}
+.lm-detail h3{font-family:var(--serif);font-weight:900;font-size:44px;line-height:1.2;margin-top:12px;letter-spacing:.04em;}
+.lm-detail-sub{font-size:13.5px;color:var(--ink-2);margin-top:8px;letter-spacing:.06em;}
+.lm-sites{list-style:none;margin-top:26px;flex:1;}
+.lm-sites li{display:flex;gap:14px;align-items:baseline;padding:14px 2px;border-bottom:1px dashed rgba(28,24,20,.16);font-size:15.5px;line-height:1.6;animation:fadeUp .45s var(--ease) both;}
+.lm-sites li::before{content:"◆";font-size:9px;color:var(--red-700);flex:none;transform:translateY(-1px);}
+.lm-sites li:nth-child(2){animation-delay:.05s}
+.lm-sites li:nth-child(3){animation-delay:.1s}
+.lm-sites li:nth-child(4){animation-delay:.15s}
+.lm-sites li:nth-child(5){animation-delay:.2s}
+.lm-sites li:nth-child(6){animation-delay:.25s}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.lm-foot{margin-top:22px;font-size:12px;letter-spacing:.1em;color:rgba(28,24,20,.5);}
+.lm-foot b{color:var(--red-700);font-weight:500;}
+.lm-cats{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:38px;}
+.lm-cats .lab{font-size:13px;letter-spacing:.14em;color:var(--ink-2);margin-right:8px;}
+.chip{font-size:13.5px;letter-spacing:.05em;padding:8px 18px;background:var(--paper-3);border:1px solid rgba(163,22,22,.25);color:var(--ink);}
+.chip b{color:var(--red-700);font-weight:700;margin-right:6px;font-family:var(--serif);}
+
+/* ===== 03 英雄人物 ===== */
+.hero-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;}
+.h-card{
+  position:relative;display:flex;flex-direction:column;min-height:236px;text-align:left;
+  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.015));
+  border:1px solid rgba(201,164,92,.24);padding:24px 20px 20px;cursor:pointer;color:var(--paper);
+  transition:transform .35s var(--ease),border-color .35s,background .35s;
+}
+.h-card::after{content:"";position:absolute;right:8px;top:8px;width:14px;height:14px;border-top:1px solid rgba(201,164,92,.5);border-right:1px solid rgba(201,164,92,.5);transition:.3s;}
+.h-card:hover{transform:translateY(-6px);border-color:var(--gold);background:rgba(201,164,92,.09);}
+.h-card:hover::after{width:22px;height:22px;border-color:var(--gold-light);}
+.h-seal{width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(201,164,92,.65);background:rgba(163,22,22,.5);font-family:var(--serif);font-weight:700;font-size:21px;color:var(--gold-light);margin-bottom:16px;}
+.h-name{font-family:var(--serif);font-weight:700;font-size:23px;letter-spacing:.06em;line-height:1.2;}
+.h-years{font-size:11.5px;letter-spacing:.08em;color:rgba(245,239,228,.5);margin:5px 0 9px;}
+.h-role{font-size:12.5px;line-height:1.75;color:rgba(245,239,228,.74);flex:1;}
+.h-more{margin-top:14px;font-size:11px;letter-spacing:.2em;color:var(--gold);}
+.h-tip{margin-top:26px;font-size:12.5px;letter-spacing:.12em;color:rgba(245,239,228,.42);text-align:right;}
+
+/* 人物弹窗 */
+.modal{position:fixed;inset:0;z-index:600;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(14,2,2,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .35s;}
+.modal.open{opacity:1;pointer-events:auto;}
+.modal-box{position:relative;width:min(620px,100%);max-height:88vh;overflow-y:auto;background:var(--paper);color:var(--ink);border-top:4px solid var(--red-700);padding:42px 44px 36px;transform:translateY(22px);transition:transform .4s var(--ease);}
+.modal.open .modal-box{transform:none;}
+.modal-close{position:absolute;top:14px;right:14px;width:38px;height:38px;border:1px solid rgba(28,24,20,.2);background:transparent;color:var(--ink);font-size:20px;line-height:1;cursor:pointer;transition:.25s;}
+.modal-close:hover{background:var(--red-700);border-color:var(--red-700);color:var(--paper);}
+.m-eyebrow{font-size:12px;letter-spacing:.26em;color:var(--red-700);}
+.modal-box h3{font-family:var(--serif);font-weight:900;font-size:40px;line-height:1.2;margin-top:8px;letter-spacing:.05em;}
+.m-years{font-size:13px;color:var(--ink-2);letter-spacing:.08em;margin-top:6px;}
+.m-role{display:inline-block;margin-top:16px;font-size:13px;letter-spacing:.08em;color:var(--red-700);border:1px solid rgba(163,22,22,.35);padding:4px 12px;}
+.m-story{margin-top:20px;font-size:15.5px;line-height:2;color:var(--ink);}
+.m-quote{margin-top:22px;padding:4px 0 4px 18px;border-left:3px solid var(--gold);font-family:var(--serif);font-size:17px;line-height:1.8;color:var(--red-800);}
+
+/* ===== 04 红色地名 ===== */
+.pn-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:64px;align-items:start;}
+.pn-lead{font-family:var(--serif);font-weight:600;font-size:clamp(21px,2.2vw,27px);line-height:1.85;letter-spacing:.02em;margin-bottom:28px;}
+.pn-lead mark{background:linear-gradient(transparent 62%,rgba(163,22,22,.2) 0);color:var(--red-800);padding:0 2px;}
+.pn-body p{font-size:15.5px;line-height:2.05;color:var(--ink-2);margin-bottom:18px;}
+.pn-body p b{color:var(--ink);font-weight:500;}
+.pn-spirits{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;}
+.pn-spirits span{font-size:13.5px;letter-spacing:.06em;padding:8px 16px;border:1px solid rgba(163,22,22,.3);color:var(--red-800);background:var(--paper-3);}
+.pn-side{display:flex;flex-direction:column;gap:16px;}
+.pn-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.pn-stat{background:var(--paper-3);border:1px solid rgba(28,24,20,.1);padding:24px 24px 20px;position:relative;}
+.pn-stat::before{content:"";position:absolute;top:0;left:24px;width:26px;height:2px;background:var(--red-700);}
+.pn-stat b{display:block;font-family:var(--serif);font-weight:900;font-size:46px;line-height:1;color:var(--red-800);}
+.pn-stat b small{font-family:var(--sans);font-size:14px;font-weight:400;margin-left:3px;color:var(--ink-2);}
+.pn-stat span{display:block;font-size:12.5px;letter-spacing:.12em;color:var(--ink-2);margin-top:10px;}
+.pn-quote{position:relative;background:linear-gradient(150deg,var(--red-800),var(--red-950));color:var(--paper);padding:38px 36px 32px;overflow:hidden;}
+.pn-quote::before{content:"“";position:absolute;top:-16px;right:18px;font-family:Georgia,serif;font-size:140px;line-height:1;color:rgba(201,164,92,.22);}
+.pn-quote p{position:relative;font-family:var(--serif);font-weight:600;font-size:19px;line-height:1.9;letter-spacing:.03em;color:var(--paper);}
+.pn-quote span{display:block;margin-top:18px;font-size:12px;letter-spacing:.2em;color:var(--gold-light);}
+
+/* ===== 05 展陈现场 ===== */
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:88px;gap:14px;}
+.g-item{position:relative;overflow:hidden;cursor:zoom-in;background:#2a0707;margin:0;}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease),filter .5s;filter:saturate(.96) contrast(1.03);}
+.g-item:hover img{transform:scale(1.07);filter:saturate(1.05) contrast(1.05);}
+.g-item figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;
+  background:linear-gradient(transparent,rgba(16,2,2,.88));color:var(--paper);
+  font-size:12.5px;letter-spacing:.06em;line-height:1.6;opacity:0;transform:translateY(8px);transition:.4s var(--ease);
+}
+.g-item:hover figcaption,.g-item:focus-visible figcaption{opacity:1;transform:none;}
+.g-item .g-no{position:absolute;top:12px;left:14px;font-family:var(--serif);font-size:12px;letter-spacing:.1em;color:rgba(245,239,228,.85);background:rgba(40,5,5,.5);padding:2px 7px;backdrop-filter:blur(4px);}
+.g1{grid-column:span 7;grid-row:span 4;}
+.g2{grid-column:span 5;grid-row:span 2;}
+.g3{grid-column:span 5;grid-row:span 2;}
+.g4{grid-column:span 5;grid-row:span 3;}
+.g5{grid-column:span 7;grid-row:span 3;}
+.g6{grid-column:span 4;grid-row:span 3;}
+.g7{grid-column:span 4;grid-row:span 3;}
+.g8{grid-column:span 4;grid-row:span 3;}
+.g9{grid-column:span 3;grid-row:span 3;}
+.g10{grid-column:span 3;grid-row:span 3;}
+.g11{grid-column:span 3;grid-row:span 3;}
+.g12{grid-column:span 3;grid-row:span 3;}
+
+/* 灯箱 */
+.lightbox{position:fixed;inset:0;z-index:700;background:rgba(10,2,2,.95);display:flex;align-items:center;justify-content:center;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .3s;}
+.lightbox.open{opacity:1;pointer-events:auto;}
+.lb-img{max-width:90vw;max-height:76vh;object-fit:contain;box-shadow:0 30px 80px rgba(0,0,0,.6);border:1px solid rgba(201,164,92,.25);}
+.lb-cap{margin-top:18px;max-width:76vw;text-align:center;color:rgba(245,239,228,.85);font-size:14px;letter-spacing:.08em;line-height:1.7;}
+.lb-count{position:absolute;top:22px;left:26px;color:var(--gold);font-family:var(--serif);font-size:15px;letter-spacing:.14em;}
+.lb-btn{position:absolute;width:46px;height:46px;border:1px solid rgba(201,164,92,.45);background:rgba(40,6,6,.5);color:var(--gold-light);font-size:20px;cursor:pointer;transition:.25s;display:grid;place-items:center;}
+.lb-btn:hover{background:var(--red-700);border-color:var(--red-700);color:var(--paper);}
+.lb-close{top:18px;right:22px;}
+.lb-prev{left:20px;top:50%;transform:translateY(-50%);}
+.lb-next{right:20px;top:50%;transform:translateY(-50%);}
+
+/* ===== 06 薪火小测 ===== */
+#quiz{background:radial-gradient(900px 500px at 15% 0%,rgba(192,38,31,.45),transparent 60%),linear-gradient(160deg,#5b0909,#3a0606 70%);color:var(--paper);}
+.quiz-wrap{max-width:860px;margin:0 auto;border:1px solid rgba(201,164,92,.32);background:rgba(18,2,2,.26);padding:44px 50px 42px;position:relative;}
+.quiz-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px;}
+.quiz-dots{display:flex;gap:8px;}
+.quiz-dots i{width:26px;height:3px;background:rgba(245,239,228,.18);transition:.35s;}
+.quiz-dots i.done{background:var(--gold);}
+.quiz-dots i.now{background:var(--gold-light);box-shadow:0 0 10px rgba(230,209,160,.7);}
+.quiz-count{font-size:12.5px;letter-spacing:.2em;color:rgba(245,239,228,.55);}
+.quiz-q{font-family:var(--serif);font-weight:700;font-size:clamp(21px,2.5vw,27px);line-height:1.55;letter-spacing:.03em;margin-bottom:28px;min-height:84px;}
+.quiz-opts{display:flex;flex-direction:column;gap:12px;}
+.opt{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:15px 20px;background:rgba(245,239,228,.045);border:1px solid rgba(245,239,228,.2);color:var(--paper);font-size:15.5px;line-height:1.5;cursor:pointer;transition:.25s;}
+.opt .k{flex:none;width:28px;height:28px;display:grid;place-items:center;border:1px solid rgba(201,164,92,.5);font-size:12px;color:var(--gold-light);font-family:var(--serif);}
+.opt:hover:not(:disabled){border-color:var(--gold);background:rgba(201,164,92,.1);}
+.opt:disabled{cursor:default;}
+.opt.correct{border-color:#8fc49a;background:rgba(70,130,80,.3);}
+.opt.correct .k{border-color:#8fc49a;color:#c9ebd0;}
+.opt.wrong{border-color:#e0705f;background:rgba(170,35,25,.42);}
+.opt.wrong .k{border-color:#e0705f;color:#ffd3ca;}
+.quiz-fb{min-height:52px;margin-top:18px;font-size:14.5px;line-height:1.8;color:var(--gold-light);}
+.quiz-fb b{color:var(--paper);}
+.quiz-foot{display:flex;justify-content:flex-end;margin-top:8px;}
+.quiz-result{text-align:center;padding:14px 0 6px;}
+.qr-ring{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--gold) calc(var(--p,0)*1%),rgba(245,239,228,.14) 0);}
+.qr-ring::before{content:"";position:absolute;inset:8px;border-radius:50%;background:#3b0808;}
+.qr-num{position:relative;font-family:var(--serif);font-weight:900;font-size:54px;color:var(--gold-light);line-height:1;}
+.qr-num small{font-size:16px;opacity:.65;}
+.qr-badge{font-family:var(--serif);font-weight:700;font-size:27px;letter-spacing:.14em;color:var(--paper);}
+.qr-desc{max-width:560px;margin:14px auto 28px;font-size:14.5px;line-height:1.9;color:rgba(245,239,228,.68);}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#150303;color:rgba(245,239,228,.62);padding:64px 0 30px;border-top:1px solid rgba(201,164,92,.28);}
+.foot-grid{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:48px;padding-bottom:42px;border-bottom:1px solid rgba(245,239,228,.1);}
+.foot-brand{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+.foot-brand b{font-family:var(--serif);font-weight:900;font-size:21px;letter-spacing:.16em;color:var(--paper);}
+.foot-slogan{font-size:14px;line-height:1.9;letter-spacing:.06em;max-width:320px;}
+.foot-col h4{font-size:12.5px;letter-spacing:.24em;color:var(--gold);font-weight:500;margin-bottom:16px;}
+.foot-col ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
+.foot-col a{font-size:14px;letter-spacing:.06em;transition:color .25s;}
+.foot-col a:hover{color:var(--gold-light);}
+.foot-col p{font-size:12.5px;line-height:1.95;letter-spacing:.02em;}
+.foot-bottom{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;padding-top:22px;font-size:12px;letter-spacing:.08em;color:rgba(245,239,228,.4);}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:22px;bottom:24px;z-index:310;width:46px;height:46px;border:1px solid rgba(201,164,92,.5);background:rgba(91,9,9,.92);color:var(--gold-light);font-size:17px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;display:grid;place-items:center;}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--red-700);border-color:var(--red-700);color:var(--paper);}
+
+/* ===== 响应式 ===== */
+@media (max-width:1080px){
+  .hero-grid{grid-template-columns:repeat(4,1fr);}
+  .nav-links{gap:18px;}
+  .pn-grid{gap:40px;}
+}
+@media (max-width:900px){
+  .nav-inner{height:auto;flex-wrap:wrap;padding:10px 20px 0;row-gap:0;}
+  .brand{padding-bottom:10px;}
+  .nav-links{order:3;width:100%;overflow-x:auto;gap:22px;padding:2px 0 10px;scrollbar-width:none;}
+  .nav-links::-webkit-scrollbar{display:none;}
+  .nav-cta{padding:7px 14px;font-size:12px;}
+  .container{padding:0 20px;}
+  .section{padding:82px 0;scroll-margin-top:112px;}
+  .sec-head{grid-template-columns:auto 1fr;gap:18px;}
+  .sec-desc{grid-column:1 / -1;text-align:left;max-width:none;margin-top:-10px;}
+  .hero-inner{padding:96px 0 64px;}
+  .hero-seal{left:auto;right:6vw;top:-6px;width:68px;height:68px;font-size:19px;padding:6px;}
+  .hero-rail{display:none;}
+  .lm-grid{grid-template-columns:1fr;}
+  .lm-map{min-height:560px;}
+  .pn-grid{grid-template-columns:1fr;gap:38px;}
+  .hero-grid{grid-template-columns:repeat(3,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:34px;}
+  .gallery{grid-auto-rows:74px;}
+}
+@media (max-width:720px){
+  .hero-eyebrow{font-size:11px;letter-spacing:.16em;gap:10px;margin-bottom:26px;white-space:nowrap;}
+  .hero-eyebrow::before{width:22px;}
+  .hero-eyebrow i{letter-spacing:.06em;}
+  .sec-head{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding-bottom:22px;margin-bottom:36px;}
+  .sec-num{font-size:46px;line-height:1;}
+  .sec-title h2{font-size:29px;text-wrap:balance;}
+  .sec-desc{text-align:left;margin-top:6px;}
+  .hero-stats{grid-template-columns:1fr 1fr;margin-top:46px;}
+  .hs{padding:18px 16px 0 0;}
+  .hs + .hs{padding-left:0;}
+  .hs:nth-child(3),.hs:nth-child(4){padding-top:20px;}
+  .hs:nth-child(3)::before,.hs:nth-child(4)::before{display:none;}
+  .hs:nth-child(2)::before{top:20px;}
+  .hs:nth-child(3)::before{content:"";display:block;left:0;top:22px;bottom:2px;width:1px;}
+  .hero-sub{font-size:15.5px;}
+  .btn{padding:13px 22px;font-size:14px;}
+  .tl::before{left:7px;}
+  .tl-item{grid-template-columns:1fr;padding-left:32px;padding-bottom:28px;}
+  .tl-year{text-align:left;padding:0 0 10px;font-size:23px;}
+  .tl-year small{display:inline;margin-left:10px;}
+  .tl-dot{left:7px;top:8px;}
+  .tl-card{margin-left:0;}
+  .lm-detail{padding:30px 24px 26px;}
+  .lm-detail h3{font-size:36px;}
+  .lm-map{min-height:520px;}
+  .hero-grid{grid-template-columns:repeat(2,1fr);gap:12px;}
+  .h-card{min-height:212px;padding:20px 16px 16px;}
+  .h-name{font-size:20px;}
+  .hero-grid .h-role{font-size:12px;}
+  .gallery{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:10px;}
+  .g1,.g2,.g3,.g4,.g5,.g6,.g7,.g8,.g9,.g10,.g11,.g12{grid-column:span 1;grid-row:auto;aspect-ratio:4/3;}
+  .g1{grid-column:span 2;aspect-ratio:16/10;}
+  .g-item figcaption{opacity:1;transform:none;font-size:11.5px;padding:26px 12px 10px;}
+  .quiz-wrap{padding:30px 22px 28px;}
+  .quiz-q{min-height:0;}
+  .modal-box{padding:34px 24px 28px;}
+  .modal-box h3{font-size:32px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .lb-prev{left:8px;}
+  .lb-next{right:8px;}
+  .to-top{right:14px;bottom:16px;}
+}
+@media (max-width:420px){
+  .hero-title{font-size:58px;}
+  .hero-seal{width:56px;height:56px;font-size:16px;right:2vw;top:-30px;}
+  .hs-num{font-size:34px;}
+  .pn-stats{grid-template-columns:1fr 1fr;gap:10px;}
+  .pn-stat{padding:20px 16px 16px;}
+  .pn-stat b{font-size:38px;}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="site-header">
+  <div class="nav-inner">
+    <a class="brand" href="#home" aria-label="红色薪火 百年大连">
+      <svg class="brand-mark" viewBox="0 0 34 38" fill="none" aria-hidden="true">
+        <path d="M17 1.5l4.4 9.3 10.1 1.3-7.4 7 1.9 10L17 24.3 8 29.1l1.9-10-7.4-7 10.1-1.3L17 1.5z" stroke="#c9a45c" stroke-width="1.4" fill="rgba(201,164,92,.16)"/>
+        <circle cx="17" cy="17" r="3.2" fill="#c9a45c"/>
+      </svg>
+      <span class="brand-text"><b>红色薪火</b><span>Dalian · Red Memory</span></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">首页</a></li>
+      <li><a href="#history">百年历程</a></li>
+      <li><a href="#landmarks">红色地标</a></li>
+      <li><a href="#heroes">英雄人物</a></li>
+      <li><a href="#placenames">红色地名</a></li>
+      <li><a href="#gallery">展陈现场</a></li>
+    </ul>
+    <button class="nav-cta" id="navQuiz" type="button">薪火小测</button>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="home">
+  <img class="hero-bg" id="heroBg" src="assets/hero-title.jpg" alt="《传承红色薪火 筑牢健康根基》主题展陈主视觉墙">
+  <div class="hero-shade"></div>
+  <div class="hero-inner">
+    <div class="container">
+      <div class="hero-eyebrow reveal">中国大连革命史 <i>· 1926—2026</i></div>
+      <h1 class="hero-title reveal">
+        <span class="l1">红色薪火</span>
+        <span class="l2">百年大连</span>
+        <span class="hero-seal" aria-hidden="true"><span>薪</span><span>火</span><span>相</span><span>传</span></span>
+      </h1>
+      <p class="hero-sub reveal">从殖民暗夜中的第一声呐喊，到人民城市的曙光初照——循着 <b>127 个红色地名</b>，重走这座英雄城市的百年奋斗路。</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-gold" href="#history">开启百年之旅 <span class="arr">→</span></a>
+        <a class="btn btn-ghost" href="#landmarks">寻访红色地标</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="hs">
+          <div class="hs-num"><span class="count" data-target="127">0</span><small>个</small></div>
+          <div class="hs-label">重要红色地名</div>
+        </div>
+        <div class="hs">
+          <div class="hs-num"><span class="count" data-target="103">0</span><small>年</small></div>
+          <div class="hs-label">时间跨度</div>
+        </div>
+        <div class="hs">
+          <div class="hs-num">7<small>区</small>2<small>市</small>1<small>县</small></div>
+          <div class="hs-label">分布范围</div>
+        </div>
+        <div class="hs">
+          <div class="hs-num"><span class="count" data-target="160">0</span><small>处</small></div>
+          <div class="hs-label">革命遗址遗迹</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-rail">山海为证 · 薪火不息</div>
+  <div class="hero-scroll"><span>SCROLL</span><i></i></div>
+</section>
+
+<!-- ===== 标语带 ===== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>传承红色薪火<em>✦</em></span><span>筑牢健康根基<em>✦</em></span><span>用好红色资源<em>✦</em></span><span>赓续红色血脉<em>✦</em></span><span>山海为证 薪火不息<em>✦</em></span>
+    <span>传承红色薪火<em>✦</em></span><span>筑牢健康根基<em>✦</em></span><span>用好红色资源<em>✦</em></span><span>赓续红色血脉<em>✦</em></span><span>山海为证 薪火不息<em>✦</em></span>
+  </div>
+</div>
+
+<!-- ===== 01 百年历程 ===== -->
+<section class="section" id="history">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">01</div>
+      <div class="sec-title">
+        <div class="eyebrow">CENTENNIAL JOURNEY</div>
+        <h2>百年历程 · 星火燎原</h2>
+      </div>
+      <p class="sec-desc">从 1923 年大连中华工学会成立，到 1945 年大连解放、人民政权建立，再到 1949 年新中国成立——这座城市的每一步，都写满不屈与荣光。</p>
+    </div>
+
+    <div class="tl-tabs reveal" role="tablist" aria-label="历史时期筛选">
+      <button class="tl-tab active" data-era="all" type="button">全部历程</button>
+      <button class="tl-tab" data-era="a" type="button">星火初燃<small>1919—1927</small></button>
+      <button class="tl-tab" data-era="b" type="button">浴血抗争<small>1927—1945</small></button>
+      <button class="tl-tab" data-era="c" type="button">解放新生<small>1945—1949</small></button>
+    </div>
+
+    <div class="tl" id="timeline">
+      <article class="tl-item reveal" data-era="a">
+        <div class="tl-year">1919<small>五四风雷</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">思想启蒙</span>
+          <h3>新文化运动与马克思主义传入旅大</h3>
+          <p>受五四运动与十月革命影响，《新青年》等进步报刊在旅大青年与工人中流传，反日爱国运动此起彼伏，为大连工人阶级的觉醒埋下火种。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="a">
+        <div class="tl-year">1923<small>12月2日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">工运摇篮</span>
+          <h3>大连中华工学会成立</h3>
+          <p>受京汉铁路“二七”大罢工影响，傅景阳等进步青年发起成立“满铁沙河口工场华人工学会”，次年更名为大连中华工学会——大连地区最早的工会组织，东北地区最早的公开工人团体之一。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="a">
+        <div class="tl-year">1925<small>组织发展</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">红色火种</span>
+          <h3>傅景阳成为中共在大连发展的第一位党员</h3>
+          <p>同年 5 月，福纺纱厂成立工学会分会，侯立鉴任会长，到年底全厂约七成工人加入工学会；党的力量开始在产业工人中扎根。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="a">
+        <div class="tl-year">1926<small>1月15日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">开天辟地</span>
+          <h3>中国共产党大连特别支部成立</h3>
+          <p>杨志云、董秀峰、张云峰、王少坡、杨显庭、阎启明、张文明、秦茂轩 8 名超龄团员转为党员，连同此前入党的傅景阳共 9 名党员，杨志云任书记。大连的革命斗争从此有了统一领导核心。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="a">
+        <div class="tl-year">1926<small>4月27日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">震动全国</span>
+          <h3>福纺纱厂“四二七”大罢工</h3>
+          <p>在中共大连地委领导下，总指挥侯立鉴拉响汽笛，全厂千余名工人冲出大门。罢工坚持 <b>101 天</b>，于 8 月 5 日胜利复工，与省港大罢工南北遥相呼应，在东北工运史上写下浓墨重彩的一笔。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="b">
+        <div class="tl-year">1927<small>8月20日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">转入地下</span>
+          <h3>工学会被查封，秘密斗争继续</h3>
+          <p>日本殖民当局查封大连中华工学会。党和工会转入地下，先后以益记笔店、人和堂中药店、志成书房等为秘密联络站，在黑暗中坚守革命火种。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="b">
+        <div class="tl-year">1930s<small>抗日救亡</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">隐蔽战线</span>
+          <h3>国际情报组与地下电台的秘密斗争</h3>
+          <p>“抗日放火团”等国际情报组织在大连开展抗日活动，火烧日军军用物资；国际反法西斯秘密电台传递情报，旅顺日俄监狱的党支部则在铁窗内坚持斗争。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="b">
+        <div class="tl-year">1933<small>11月15日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">英烈千秋</span>
+          <h3>旅顺籍英烈金伯阳壮烈牺牲</h3>
+          <p>这位曾投身福纺大罢工宣传鼓动的青年，1931 年任中共满洲省委常委，牺牲时年仅 26 岁。他的名字被列入《八一宣言》所列抗日救国捐躯的民族英雄行列。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="c">
+        <div class="tl-year">1945<small>8月22日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">天翻地覆</span>
+          <h3>大连解放，结束日本殖民统治</h3>
+          <p>苏联红军进驻旅大，大连从日本帝国主义近半个世纪的殖民枷锁下解放出来，成为中国共产党的最早解放的大城市之一。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="c">
+        <div class="tl-year">1945<small>9月</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">挺进东北</span>
+          <h3>八路军部队从庄河、貔子窝登陆</h3>
+          <p>吕其恩等率部从庄河王家岛登陆，建立民主政权；罗荣桓率山东军区部队在普兰店貔子窝登陆，为开辟东北根据地赢得先机。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="c">
+        <div class="tl-year">1945<small>11月</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">人民政权</span>
+          <h3>中共大连市委成立</h3>
+          <p>韩光等领导组建第一届中共大连市委。在苏军军事管制、特殊复杂的形势下，市委处于暗处、抓住实权、打好基础，城市各项工作迅速打开局面。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="c">
+        <div class="tl-year">1947<small>7月</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">兵工传奇</span>
+          <h3>大连建新公司正式运转</h3>
+          <p>我党在大连组建的第一个现代化大型兵工联合企业，下辖炮弹、引信、钢铁、化学、机械、制罐等六厂。1947—1950 年共生产各式山炮弹 54.57 万发，“华东地区的解放，离不开山东的小推车和大连的大炮弹”。</p>
+        </div>
+      </article>
+
+      <article class="tl-item reveal" data-era="c">
+        <div class="tl-year">1949<small>10月1日</small></div><span class="tl-dot"></span>
+        <div class="tl-card">
+          <span class="tl-tag">换了人间</span>
+          <h3>新中国成立，旅大人民迎来新纪元</h3>
+          <p>从殖民统治到人民城市，从秘密斗争到公开执政，大连人民在中国共产党领导下，以工厂、港口和兵工为后方，为全国解放和新中国建设持续贡献力量。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 02 红色地标 ===== -->
+<section class="section section-paper2" id="landmarks">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">02</div>
+      <div class="sec-title">
+        <div class="eyebrow">RED LANDMARKS</div>
+        <h2>红色地标 · 山海星罗</h2>
+      </div>
+      <p class="sec-desc">一处地名，一段党史。127 个重要红色地名分布于大连 7 区 2 市 1 县，点击示意图上的节点，寻访各区的代表性红色地标。</p>
+    </div>
+
+    <div class="lm-grid reveal">
+      <div class="lm-map" id="lmMap">
+        <svg class="lm-contours" viewBox="0 0 560 640" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <radialGradient id="seaGlow" cx="78%" cy="62%" r="55%">
+              <stop offset="0%" stop-color="#c0261f" stop-opacity=".35"/>
+              <stop offset="100%" stop-color="#c0261f" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="560" height="640" fill="url(#seaGlow)"/>
+          <g fill="none" stroke="#c9a45c" stroke-opacity=".22" stroke-width="1">
+            <path d="M-40 120 C 80 60, 200 130, 300 90 S 480 40, 620 110"/>
+            <path d="M-40 180 C 80 120, 210 190, 310 150 S 490 100, 620 170"/>
+            <path d="M-40 250 C 90 190, 200 260, 320 220 S 500 170, 620 240"/>
+            <path d="M-30 470 C 90 400, 230 470, 330 440 S 470 400, 600 470"/>
+            <path d="M-30 540 C 100 470, 240 540, 350 505 S 480 470, 600 540"/>
+            <path d="M-30 610 C 110 540, 250 610, 360 575 S 490 540, 600 610"/>
+          </g>
+          <g fill="none" stroke="#e6d1a0" stroke-opacity=".14" stroke-width="1">
+            <circle cx="300" cy="330" r="70"/>
+            <circle cx="300" cy="330" r="130"/>
+            <circle cx="300" cy="330" r="200"/>
+            <circle cx="300" cy="330" r="275"/>
+          </g>
+          <path d="M40 560 C 120 520, 150 590, 240 570 S 360 600, 520 560" fill="none" stroke="#c9a45c" stroke-opacity=".3" stroke-width="1.2" stroke-dasharray="2 7"/>
+        </svg>
+        <div class="lm-map-top"><b>大连市 · 红色地名分布</b><span>DALIAN RED PLACE-NAME MAP</span></div>
+        <!-- 节点由 JS 注入 -->
+        <div class="lm-map-note">布局为示意 · 非精确地理比例</div>
+      </div>
+
+      <div class="lm-detail" id="lmDetail" aria-live="polite"></div>
+    </div>
+
+    <div class="lm-cats reveal">
+      <span class="lab">六类红色地名</span>
+      <span class="chip"><b>壹</b>重要建筑物</span>
+      <span class="chip"><b>贰</b>重要机构会议旧址</span>
+      <span class="chip"><b>叁</b>重要事件发生地</span>
+      <span class="chip"><b>肆</b>发生过重大事件的政区</span>
+      <span class="chip"><b>伍</b>聚落</span>
+      <span class="chip"><b>陆</b>自然地理实体</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 英雄人物 ===== -->
+<section class="section section-dark" id="heroes">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">03</div>
+      <div class="sec-title">
+        <div class="eyebrow">HEROES OF THE ERA</div>
+        <h2>英雄人物 · 山河铭记</h2>
+      </div>
+      <p class="sec-desc">他们或生于斯、长于斯，或把青春与热血洒在这片山海之间。点击人物卡片，读一段滚烫的人生。</p>
+    </div>
+
+    <div class="hero-grid" id="heroGrid"><!-- 卡片由 JS 生成 --></div>
+    <div class="h-tip">— 点击卡片 · 展开人物故事 —</div>
+  </div>
+</section>
+
+<!-- 人物弹窗 -->
+<div class="modal" id="heroModal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- ===== 04 红色地名 ===== -->
+<section class="section" id="placenames">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">04</div>
+      <div class="sec-title">
+        <div class="eyebrow">NAMES THAT CARRY MEMORY</div>
+        <h2>红色地名 · 精神的坐标</h2>
+      </div>
+      <p class="sec-desc">地名是历史的注脚，也是记忆的坐标。大连的红色地名，承载着这座英雄城市的革命足迹与精神密码。</p>
+    </div>
+
+    <div class="pn-grid">
+      <div class="pn-body reveal">
+        <p class="pn-lead">红色地名，是中国人民走过革命、建设、改革、新时代中国特色社会主义等历史时期留下的<mark>奋斗足迹</mark>，是党史上重要历史事件的构件，也是红色基因的重要载体。</p>
+        <p>大连的红色地名，是大连优秀地名文化资源的首要组成部分，更是大连红色文化资源的重要载体和来源。据不完全统计，大连重要红色地名共 <b>127 个</b>，时间跨度 <b>103 年</b>，分布范围覆盖 <b>7 区 2 市 1 县</b>，主要包括重要建筑物、重要机构会议旧址、重要事件发生地，以及发生过重大事件的政区、聚落、自然地理实体等 <b>6 个类别</b>。</p>
+        <p>它们与大连的革命遗址、英烈纪念设施、爱国主义教育基地等载体一起，共同构成了巍峨壮丽的大连红色文化资源平台，承载着这座英雄城市开启党的建设、开展工人运动、参加抗日战争、迎来解放的百年红色历程。</p>
+        <p>周恩来、罗荣桓、关向应、徐海东、万毅、韩光、欧阳钦等红色历史人物曾在这里战斗、工作和生活；傅景阳、福纺纱厂“四二七”大罢工总指挥侯立鉴、“中国的保尔·柯察金”吴运铎等优秀共产党员，更把名字永远刻进了大连的山海之间。</p>
+        <div class="pn-spirits">
+          <span>同仇敌忾、不屈不挠的革命精神</span>
+          <span>不甘落后、奋勇当先的拼搏进取精神</span>
+          <span>山海为证 · 薪火相传</span>
+        </div>
+      </div>
+
+      <aside class="pn-side reveal">
+        <div class="pn-stats">
+          <div class="pn-stat"><b>127<small>个</small></b><span>重要红色地名</span></div>
+          <div class="pn-stat"><b>103<small>年</small></b><span>时间跨度</span></div>
+          <div class="pn-stat"><b>7·2·1</b><span>区市县的分布版图</span></div>
+          <div class="pn-stat"><b>6<small>类</small></b><span>红色地名类别</span></div>
+        </div>
+        <blockquote class="pn-quote">
+          <p>这些红色地名所构成的文化富矿、文化天空和文化海洋，都是大连人民共同拥有的宝贵精神财富。</p>
+          <span>—— 主题展陈《前言》</span>
+        </blockquote>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 05 展陈现场 ===== -->
+<section class="section section-paper2" id="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">05</div>
+      <div class="sec-title">
+        <div class="eyebrow">EXHIBITION SCENES</div>
+        <h2>展陈现场 · 走进红色展厅</h2>
+      </div>
+      <p class="sec-desc">“传承红色薪火 筑牢健康根基”主题展陈以红色地名为主线，串起百年党史中的大连记忆。点击图片可放大查看。</p>
+    </div>
+
+    <div class="gallery" id="galleryGrid">
+      <figure class="g-item g1" data-index="0">
+        <span class="g-no">01</span>
+        <img src="assets/hero-title.jpg" alt="主题展陈主视觉墙：传承红色薪火 筑牢健康根基" loading="lazy">
+        <figcaption>主题展陈主视觉：传承红色薪火 筑牢健康根基</figcaption>
+      </figure>
+      <figure class="g-item g2" data-index="1">
+        <span class="g-no">02</span>
+        <img src="assets/gallery-panels.jpg" alt="发扬红色传统 赓续红色血脉主题展板" loading="lazy">
+        <figcaption>“发扬红色传统 赓续红色血脉”主题展板</figcaption>
+      </figure>
+      <figure class="g-item g3" data-index="2">
+        <span class="g-no">03</span>
+        <img src="assets/gallery-corridor.jpg" alt="展览长廊，百年历程徐徐展开" loading="lazy">
+        <figcaption>展览长廊：百年历程徐徐展开</figcaption>
+      </figure>
+      <figure class="g-item g4" data-index="3">
+        <span class="g-no">04</span>
+        <img src="assets/gallery-map.jpg" alt="大连市重要红色地名分布图展墙" loading="lazy">
+        <figcaption>大连市重要红色地名分布图</figcaption>
+      </figure>
+      <figure class="g-item g5" data-index="4">
+        <span class="g-no">05</span>
+        <img src="assets/gallery-guide.jpg" alt="讲解员向参观者介绍旅大红色历史" loading="lazy">
+        <figcaption>讲解员向参观者介绍展板上的红色记忆</figcaption>
+      </figure>
+      <figure class="g-item g6" data-index="5">
+        <span class="g-no">06</span>
+        <img src="assets/gallery-gather.jpg" alt="展陈一角：红色地名分布图与主题墙" loading="lazy">
+        <figcaption>展陈一角：红色地名分布图与主题墙</figcaption>
+      </figure>
+      <figure class="g-item g7" data-index="6">
+        <span class="g-no">07</span>
+        <img src="assets/gallery-red-wall.jpg" alt="红色地名专题展板墙" loading="lazy">
+        <figcaption>红色地名专题展板墙</figcaption>
+      </figure>
+      <figure class="g-item g8" data-index="7">
+        <span class="g-no">08</span>
+        <img src="assets/gallery-hall.jpg" alt="展厅内景：一处地名，一段党史" loading="lazy">
+        <figcaption>展厅内景：一处地名，一段党史</figcaption>
+      </figure>
+      <figure class="g-item g9" data-index="8">
+        <span class="g-no">09</span>
+        <img src="assets/gallery-entrance.jpg" alt="展厅入口，步入大连市重要红色地名分布图" loading="lazy">
+        <figcaption>展厅入口：一步跨入百年红色地名长卷</figcaption>
+      </figure>
+      <figure class="g-item g10" data-index="9">
+        <span class="g-no">10</span>
+        <img src="assets/gallery-intro.jpg" alt="入口处的红色地名管理服务平台简介展板" loading="lazy">
+        <figcaption>入口展板：红色地名管理服务平台简介</figcaption>
+      </figure>
+      <figure class="g-item g11" data-index="10">
+        <span class="g-no">11</span>
+        <img src="assets/gallery-map-wall.jpg" alt="大连市重要红色地名分布图主题墙近景" loading="lazy">
+        <figcaption>主题墙近景：大连市重要红色地名分布图</figcaption>
+      </figure>
+      <figure class="g-item g12" data-index="11">
+        <span class="g-no">12</span>
+        <img src="assets/gallery-preface.jpg" alt="前言展板与展厅长廊" loading="lazy">
+        <figcaption>前言展板前，回望大连百年红色历程</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片查看">
+  <span class="lb-count" id="lbCount">01 / 08</span>
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="关闭">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="上一张">‹</button>
+  <img class="lb-img" id="lbImg" src="assets/hero-title.jpg" alt="展陈图片预览">
+  <div class="lb-cap" id="lbCap"></div>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="下一张">›</button>
+</div>
+
+<!-- ===== 06 薪火小测 ===== -->
+<section class="section section-dark" id="quiz">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-num">06</div>
+      <div class="sec-title">
+        <div class="eyebrow">RED QUIZ</div>
+        <h2>薪火小测 · 红色记忆</h2>
+      </div>
+      <p class="sec-desc">五道题，重温大连红色历史上的关键时刻。答完即可获得你的“薪火传承者”称号。</p>
+    </div>
+
+    <div class="quiz-wrap reveal" id="quizWrap">
+      <div class="quiz-top">
+        <div class="quiz-dots" id="quizDots"></div>
+        <div class="quiz-count" id="quizCount">第 1 / 5 题</div>
+      </div>
+      <div id="quizBody"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <svg width="28" height="32" viewBox="0 0 34 38" fill="none" aria-hidden="true">
+            <path d="M17 1.5l4.4 9.3 10.1 1.3-7.4 7 1.9 10L17 24.3 8 29.1l1.9-10-7.4-7 10.1-1.3L17 1.5z" stroke="#c9a45c" stroke-width="1.4" fill="rgba(201,164,92,.16)"/>
+            <circle cx="17" cy="17" r="3.2" fill="#c9a45c"/>
+          </svg>
+          <b>红色薪火 · 百年大连</b>
+        </div>
+        <p class="foot-slogan">赓续红色血脉，传承红色基因。<br>让红色地名成为照亮前路的精神坐标。</p>
+      </div>
+      <div class="foot-col">
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#history">百年历程</a></li>
+          <li><a href="#landmarks">红色地标</a></li>
+          <li><a href="#heroes">英雄人物</a></li>
+          <li><a href="#placenames">红色地名</a></li>
+          <li><a href="#gallery">展陈现场</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>内容来源</h4>
+        <p>本页内容依据“传承红色薪火 筑牢健康根基”主题展陈图文，并结合中共大连市委党史研究室等公开党史资料整理，仅用于公益宣传与党史学习教育。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大连红色革命历史宣传 · 红色薪火 百年大连</span>
+      <span>1926—2026 · 中国共产党大连组织成立 100 周年</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+/* ===== 顶部进度 & 导航 ===== */
+(function(){
+  var bar = document.getElementById('progress');
+  var header = document.querySelector('.site-header');
+  var toTop = document.getElementById('toTop');
+  var heroBg = document.getElementById('heroBg');
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  var sections = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function onScroll(){
+    var y = window.scrollY || document.documentElement.scrollTop;
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.width = (h > 0 ? (y / h * 100) : 0) + '%';
+    if(y > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+    if(heroBg && y < window.innerHeight){
+      heroBg.style.transform = 'scale(1.06) translateY(' + (y * 0.18) + 'px)';
+    }
+    var cur = '';
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 160){ cur = links[i].getAttribute('href'); }
+    });
+    if((window.innerHeight + y) >= document.documentElement.scrollHeight - 4){
+      cur = links[links.length - 1].getAttribute('href');
+    }
+    links.forEach(function(a){ a.classList.toggle('active', a.getAttribute('href') === cur); });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+  document.getElementById('navQuiz').addEventListener('click', function(){
+    document.getElementById('quiz').scrollIntoView({behavior:'smooth'});
+  });
+})();
+
+/* ===== 入场动画 & 数字滚动 ===== */
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window) || reduce){
+    els.forEach(function(el){ el.classList.add('in'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  }
+
+  function animateCount(el){
+    var target = parseInt(el.getAttribute('data-target'), 10);
+    if(reduce){ el.textContent = target; return; }
+    var start = null, dur = 1500;
+    function step(ts){
+      if(!start) start = ts;
+      var p = Math.min((ts - start) / dur, 1);
+      var eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(target * eased);
+      if(p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  var counters = document.querySelectorAll('.count');
+  if('IntersectionObserver' in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ animateCount(en.target); io2.unobserve(en.target); }
+      });
+    }, {threshold:.5});
+    counters.forEach(function(c){ io2.observe(c); });
+  } else {
+    counters.forEach(animateCount);
+  }
+})();
+
+/* ===== 01 时间线筛选 ===== */
+(function(){
+  var tabs = document.querySelectorAll('.tl-tab');
+  var items = document.querySelectorAll('.tl-item');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      var era = tab.getAttribute('data-era');
+      items.forEach(function(it){
+        var show = (era === 'all' || it.getAttribute('data-era') === era);
+        it.classList.toggle('hide', !show);
+        if(show){ it.classList.add('in'); }
+      });
+    });
+  });
+})();
+
+/* ===== 02 红色地标：区市县数据 ===== */
+var districts = [
+  { name:'中山区', x:53, y:83, tag:'城市核心区的红色印记', sites:['中共大连市工委旧址','泰东日报社旧址','大连建新公司经理部遗址','欧阳钦故居','中共旅大区党委遗址','大连中华青年会遗址'] },
+  { name:'西岗区', x:41, y:85, tag:'秘密联络站与红色学府', sites:['中共大连市委旧址','益记笔店联络点遗址','人和堂中药店联络站遗址','徐海东故居','韩光故居','旅大建国学院旧址'] },
+  { name:'沙河口区', x:28, y:82, tag:'大连工人运动的摇篮', sites:['大连中华工学会旧址','志成书房遗址','国际反法西斯地下电台遗址','张世兰墓'] },
+  { name:'甘井子区', x:35, y:71, tag:'“四二七”罢工与兵工传奇', sites:['大连福纺“四二七”大罢工遗址','中共大连县委遗址','大连县政府旧址','吴屏周烈士陵园','国际情报组抗日活动遗迹'] },
+  { name:'旅顺口区', x:12, y:90, tag:'铁窗烈火与不屈信仰', sites:['旅顺日俄监狱党支部旧址','关东公署旧址','中共旅顺市委遗址','金伯阳公园','胡家村农村党支部遗址'] },
+  { name:'金州区', x:49, y:62, tag:'关向应故里', sites:['关向应故居','关向应纪念馆','中共金县县委遗址','董秋农故居','金州连丰烈士陵园'] },
+  { name:'普兰店区', x:43, y:42, tag:'八路军登陆与辽南烽火', sites:['普兰店地区第一个党小组旧址','罗荣桓登陆貔子窝时的驻所旧址','辽南重要军事会议旧址','中共新金县委遗址','唐房革命烈士陵园'] },
+  { name:'瓦房店市', x:16, y:37, tag:'英烈长眠的热土', sites:['张筠烈士陵园','九龙山烈士陵园','谢屯镇革命烈士纪念碑'] },
+  { name:'庄河市', x:78, y:29, tag:'八路军挺进东北登陆地', sites:['八路军挺进东北登陆地纪念塑像','八路军挺进东北王家岛登陆地','中共庄河县委遗址','庄河县民主政府旧址','吕其恩、吕明仁故居','土城子战斗旧址'] },
+  { name:'长海县', x:92, y:52, tag:'海岛上的红色星火', sites:['中共长山列岛区委遗址'] }
+];
+
+(function(){
+  var map = document.getElementById('lmMap');
+  var detail = document.getElementById('lmDetail');
+  var note = map.querySelector('.lm-map-note');
+  var current = 0;
+
+  function render(i){
+    current = i;
+    var d = districts[i];
+    var nodes = map.querySelectorAll('.node');
+    nodes.forEach(function(n, k){ n.classList.toggle('active', k === i); });
+    var html = '<div class="lm-detail-label">代表性红色地标</div>' +
+      '<h3>' + d.name + '</h3>' +
+      '<div class="lm-detail-sub">' + d.tag + '</div>' +
+      '<ul class="lm-sites">' + d.sites.map(function(s){ return '<li>' + s + '</li>'; }).join('') + '</ul>' +
+      '<div class="lm-foot">点击左侧示意图节点，切换查看 <b>' + (i+1) + ' / ' + districts.length + '</b> 个区市县</div>';
+    detail.innerHTML = html;
+  }
+
+  districts.forEach(function(d, i){
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'node' + (i === 0 ? ' active' : '');
+    b.style.left = d.x + '%';
+    b.style.top = d.y + '%';
+    b.setAttribute('aria-label', d.name);
+    b.innerHTML = '<span class="nd"></span><span class="nl">' + d.name + '</span>';
+    b.addEventListener('click', function(){ render(i); });
+    map.insertBefore(b, note);
+  });
+  render(0);
+})();
+
+/* ===== 03 英雄人物数据 ===== */
+var heroes = [
+  {
+    seal:'傅', name:'傅景阳', years:'1900年生 · 瓦房店人', role:'大连地区第一位共产党员 · 大连中华工学会委员长',
+    short:'大连早期工人运动领袖，发起成立大连中华工学会，领导福纺“四二七”大罢工。',
+    story:'1919 年从“满铁”沙河口工场技工养成所毕业后，傅景阳在台车车间当钳工。受“五四”运动与京汉铁路大罢工影响，他联络 40 多名青年工人，于 1923 年 12 月 2 日成立沙河口工场华人工学会，1924 年更名为大连中华工学会。1925 年，他加入中国共产党，成为中共在大连发展的第一名党员。1926 年，他参与领导福纺纱厂“四二七”大罢工；被捕后面对酷刑坚贞不屈，始终没有暴露共产党员身份和组织秘密。',
+    quote:'“我们也应该像京汉铁路工人那样，组织起来，成立自己的团体。”'
+  },
+  {
+    seal:'侯', name:'侯立鉴', years:'大连中华工学会福纺纱厂分会会长', role:'中共福纺纱厂党支部书记 · “四二七”大罢工总指挥',
+    short:'甘井子地区第一位共产党员，拉下电闸、敲响汽笛，带领千余名工人展开百日斗争。',
+    story:'1925 年 5 月，福纺纱厂成立中华工学会分会，侯立鉴任会长，到年底全厂约七成工人加入工学会。1926 年初，经傅景阳介绍，他加入中国共产党，成为中共大连特别支部在甘井子地区发展的第一位共产党员；同年 4 月，福纺纱厂党支部成立，他任书记。4 月 27 日上午，侯立鉴下令拉下全厂总电闸、推响汽笛，千余名工人冲出工厂大门，开始震惊全国的“四二七”大罢工。罢工期间他先后两次被捕，经党组织营救出狱后继续投入斗争。',
+    quote:'坚持 101 天的罢工，最终取得了胜利。'
+  },
+  {
+    seal:'金', name:'金伯阳', years:'1907—1933 · 旅顺人', role:'中共满洲省委常委 · 抗日英烈',
+    short:'从旅顺走出的革命者，26 岁血洒疆场，名字载入《八一宣言》。',
+    story:'金伯阳 1907 年出生于旅顺，1925 年加入中国共产主义青年团。1926 年 4 月福纺大罢工中，他积极担负宣传鼓动工作，坚持指导罢工斗争。1929 年加入中国共产党，1931 年 11 月任中共满洲省委常委。1933 年 11 月 15 日壮烈牺牲，年仅 26 岁。1935 年《八一宣言》将他的名字列入抗日救国捐躯的民族英雄行列。',
+    quote:'唯有丹心共日月。'
+  },
+  {
+    seal:'关', name:'关向应', years:'1902—1946 · 金县（今金州区）人', role:'红二方面军政委 · 八路军 120 师政委',
+    short:'从金州走出的老一辈无产阶级革命家，毛泽东挽词“忠心耿耿，为党为国”。',
+    story:'关向应 1902 年出生于金县大魏家（今大连市金州区），满族。1925 年加入中国共产党，曾任共青团中央委员会书记、红二方面军政委、八路军 120 师政委，与贺龙等共同开辟湘鄂西、晋西北等革命根据地。1946 年 7 月 21 日病逝于延安，终年 44 岁。毛泽东写下“忠心耿耿，为党为国，向应同志不死”的挽词。2009 年，他入选“100 位为新中国成立作出突出贡献的英雄模范人物”。他一生 44 载，在故乡金州和大连生活了 22 年。',
+    quote:'“忠心耿耿，为党为国，向应同志不死。”—— 毛泽东'
+  },
+  {
+    seal:'吴', name:'吴运铎', years:'1917—1991', role:'大连建新公司引信厂厂长 · “中国的保尔·柯察金”',
+    short:'把一切献给党：在大连的秘密兵工厂里，用血肉之躯铸造“大炮弹”。',
+    story:'1947 年，30 岁的吴运铎与一批革命干部、技术人才来到大连，参与筹建我党第一个现代化大型兵工联合企业——大连建新公司，任引信厂厂长。在设备简陋、条件艰苦的隐蔽工厂里，他带领工人研制炮弹引信，多次负伤仍坚持工作，被誉为“中国的保尔·柯察金”。1947 至 1950 年，建新公司共生产各式山炮弹 54.57 万发，有力支援了华东与东北战场。他的自传《把一切献给党》鼓舞了一代又一代人。',
+    quote:'“把一切献给党。”'
+  },
+  {
+    seal:'万', name:'万毅', years:'1907—1997 · 金州人', role:'东北军最年轻的团长 · 开国中将',
+    short:'从金州走出的满族将领，唯一的大连籍开国中将。',
+    story:'万毅原名万允和，1907 年出生于金县（今大连市金州区），满族。1925 年考入东北军陆军军士教导队，后入东北讲武堂，毕业考试名列第一；29 岁任东北军最年轻的团长，曾率部参加西安事变。1938 年 3 月加入中国共产党。抗日战争和解放战争中屡建奇功，1955 年被授予中将军衔，是唯一的大连籍开国中将。',
+    quote:'“不怕一万，就怕万一（毅）。”'
+  },
+  {
+    seal:'韩', name:'韩光', years:'1912—2008', role:'第一届中共大连市委书记',
+    short:'1945 年在特殊形势下组建中共大连市委，处于暗处、抓住实权、打好基础。',
+    story:'1945 年 8 月大连解放后，韩光奉命来到旅大。面对苏军军事管制、国民党市党部公开挂牌的复杂局面，他经过慎重考虑，决定市委暂不公开、处于暗处，抓住实权、打好基础。1945 年 11 月，中共大连市委正式成立，韩光领导组建第一届市委，使党组织在不公开的状态下实际承担起执政职责，为大连人民政权的巩固和发展奠定了基础。',
+    quote:'“是否公开挂牌，容研究后相告。”'
+  },
+  {
+    seal:'欧', name:'欧阳钦', years:'1900—1978 · 湖南宁乡人', role:'旅大地委书记 · 旅大市委书记、市长',
+    short:'1948 年主持旅大工作，经济文化建设迅速发展，有力支援解放战争。',
+    story:'1948 年 7 月，欧阳钦调任旅大地委（后改为中共旅大区党委、区委、市委）书记。当时旅大由苏军实行军事管制，我党掌握政权却不能公开活动。他教育干部认清形势、紧密团结，和国民党反动派进行坚决斗争，完成了党中央交给的各项任务。中华人民共和国成立后，他于 1950 年至 1955 年先后任中共旅大市委书记兼旅大警备区政委；在他主持工作期间，旅大经济建设和文化建设迅速发展，向前线输送了大批干部和物资。',
+    quote:'团结一致，在政治上、思想上、组织上同心同德。'
+  },
+  {
+    seal:'徐', name:'徐海东', years:'1900—1970', role:'开国大将 · 曾在大连休养九余年',
+    short:'身经百战、九死一生的大将，1947 年来到大连养病，旧居位于中山区文化街。',
+    story:'徐海东是湖北黄陂（今大悟）人，1925 年加入中国共产党，历经北伐、土地革命和抗日战争，久经沙场、屡建奇功。1947 年 9 月 18 日，根据中共中央决定，他从威海秘密乘船来到大连养病，居中山区文化街 75 号，在大连休养九年多。初到大连第三天，美国电台就播报“中共军事要人徐海东到达大连，企图不明”，他笑答：“我的企图很明白——养病！”1955 年，他被授予大将军衔。',
+    quote:'“什么企图不明，我的企图很明白——养病！”'
+  },
+  {
+    seal:'罗', name:'罗荣桓', years:'1902—1963', role:'开国元帅 · 率部从貔子窝登陆挺进东北',
+    short:'1945 年率山东军区部队渡海登陆普兰店貔子窝，为开辟东北根据地赢得先机。',
+    story:'1945 年 9 月，罗荣桓率山东军区部队渡海挺进东北，在普兰店貔子窝（今皮口）登陆。至今，普兰店区仍保存着“罗荣桓登陆貔子窝时的驻所旧址”。这次登陆为八路军快速进入东北、建立东北根据地赢得了宝贵先机。罗荣桓 1955 年被授予中华人民共和国元帅军衔。',
+    quote:'“罗荣桓登陆貔子窝时的驻所旧址”今犹在。'
+  }
+];
+
+(function(){
+  var grid = document.getElementById('heroGrid');
+  var modal = document.getElementById('heroModal');
+  var content = document.getElementById('modalContent');
+  var closeBtn = document.getElementById('modalClose');
+  var lastFocus = null;
+
+  heroes.forEach(function(h, i){
+    var card = document.createElement('button');
+    card.type = 'button';
+    card.className = 'h-card reveal';
+    card.style.transitionDelay = ((i % 5) * 70) + 'ms';
+    card.setAttribute('aria-label', '查看' + h.name + '的故事');
+    card.innerHTML =
+      '<span class="h-seal">' + h.seal + '</span>' +
+      '<span class="h-name">' + h.name + '</span>' +
+      '<span class="h-years">' + h.years + '</span>' +
+      '<span class="h-role">' + h.short + '</span>' +
+      '<span class="h-more">展开故事 →</span>';
+    card.addEventListener('click', function(){
+      lastFocus = card;
+      content.innerHTML =
+        '<div class="m-eyebrow">英雄人物</div>' +
+        '<h3 id="modalName">' + h.name + '</h3>' +
+        '<div class="m-years">' + h.years + '</div>' +
+        '<div class="m-role">' + h.role + '</div>' +
+        '<p class="m-story">' + h.story + '</p>' +
+        '<div class="m-quote">' + h.quote + '</div>';
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
+    grid.appendChild(card);
+  });
+
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    if(lastFocus) lastFocus.focus();
+  }
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  // 新生成的卡片加入入场观察
+  var newEls = grid.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.1});
+    newEls.forEach(function(el){ io.observe(el); });
+  } else {
+    newEls.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+
+/* ===== 05 灯箱 ===== */
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('.g-item'));
+  var box = document.getElementById('lightbox');
+  var img = document.getElementById('lbImg');
+  var cap = document.getElementById('lbCap');
+  var count = document.getElementById('lbCount');
+  var cur = 0;
+
+  function show(i){
+    cur = (i + items.length) % items.length;
+    var el = items[cur];
+    var src = el.querySelector('img');
+    img.src = src.src;
+    img.alt = src.alt;
+    cap.textContent = el.querySelector('figcaption').textContent;
+    count.textContent = String(cur + 1).padStart(2, '0') + ' / ' + String(items.length).padStart(2, '0');
+  }
+  function open(i){
+    show(i);
+    box.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function close(){
+    box.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  items.forEach(function(el, i){
+    el.addEventListener('click', function(){ open(i); });
+    el.setAttribute('tabindex', '0');
+    el.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); open(i); } });
+  });
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); show(cur - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); show(cur + 1); });
+  box.addEventListener('click', function(e){ if(e.target === box) close(); });
+  document.addEventListener('keydown', function(e){
+    if(!box.classList.contains('open')) return;
+    if(e.key === 'Escape') close();
+    if(e.key === 'ArrowLeft') show(cur - 1);
+    if(e.key === 'ArrowRight') show(cur + 1);
+  });
+})();
+
+/* ===== 06 薪火小测 ===== */
+(function(){
+  var questions = [
+    {
+      q:'中国共产党大连特别支部成立于哪一年？',
+      opts:['1921 年','1923 年','1926 年','1927 年'],
+      a:2,
+      exp:'1926 年 1 月 15 日，中国共产党大连特别支部正式成立，杨志云任书记，大连的革命斗争从此有了统一领导核心。'
+    },
+    {
+      q:'震惊全国的福纺纱厂“四二七”大罢工，坚持了多少天？',
+      opts:['27 天','61 天','101 天','180 天'],
+      a:2,
+      exp:'罢工从 1926 年 4 月 27 日持续到 8 月 5 日，共 101 天，最终取得胜利，与省港大罢工南北遥相呼应。'
+    },
+    {
+      q:'被誉为“中国的保尔·柯察金”、在大连建新公司任引信厂厂长的是谁？',
+      opts:['关向应','吴运铎','万毅','金伯阳'],
+      a:1,
+      exp:'吴运铎 1947 年来到大连，任建新公司引信厂厂长，带领工人研制炮弹引信，自传《把一切献给党》影响了几代人。'
+    },
+    {
+      q:'解放战争时期我党在大连组建的第一个大型兵工联合企业是？',
+      opts:['大连中华工学会','大连建新公司','旅大建国学院','关东工业专门学校'],
+      a:1,
+      exp:'大连建新公司 1947 年正式运转，下辖炮弹、引信、钢铁、化学、机械、制罐六厂，1947—1950 年共生产各式山炮弹 54.57 万发。'
+    },
+    {
+      q:'大连于哪一天从日本殖民统治下获得解放？',
+      opts:['1945 年 8 月 15 日','1945 年 8 月 22 日','1945 年 9 月 3 日','1949 年 10 月 1 日'],
+      a:1,
+      exp:'1945 年 8 月 22 日，大连从日本帝国主义枷锁下获得解放，成为中国共产党最早解放的大城市之一。'
+    }
+  ];
+  var idx = 0, score = 0, answered = false;
+  var dots = document.getElementById('quizDots');
+  var countEl = document.getElementById('quizCount');
+  var body = document.getElementById('quizBody');
+
+  function buildDots(){
+    dots.innerHTML = '';
+    questions.forEach(function(_, i){
+      var d = document.createElement('i');
+      if(i < idx) d.className = 'done';
+      if(i === idx) d.className = 'now';
+      dots.appendChild(d);
+    });
+  }
+
+  function renderQ(){
+    answered = false;
+    buildDots();
+    countEl.textContent = '第 ' + (idx + 1) + ' / ' + questions.length + ' 题';
+    var q = questions[idx];
+    var keys = ['A','B','C','D'];
+    body.innerHTML =
+      '<div class="quiz-q">' + q.q + '</div>' +
+      '<div class="quiz-opts">' + q.opts.map(function(o, i){
+        return '<button type="button" class="opt" data-i="' + i + '"><span class="k">' + keys[i] + '</span><span>' + o + '</span></button>';
+      }).join('') + '</div>' +
+      '<div class="quiz-fb" id="quizFb"></div>' +
+      '<div class="quiz-foot" id="quizFoot"></div>';
+    var opts = body.querySelectorAll('.opt');
+    opts.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        if(answered) return;
+        answered = true;
+        var pick = parseInt(btn.getAttribute('data-i'), 10);
+        var right = (pick === q.a);
+        if(right) score++;
+        opts.forEach(function(b, bi){
+          b.disabled = true;
+          if(bi === q.a) b.classList.add('correct');
+          if(bi === pick && !right) b.classList.add('wrong');
+        });
+        var fb = document.getElementById('quizFb');
+        fb.innerHTML = (right ? '✓ 回答正确！' : '✗ 再记一记：') + '<b>' + q.exp + '</b>';
+        document.querySelectorAll('#quizDots i')[idx].className = 'done';
+        var foot = document.getElementById('quizFoot');
+        var nb = document.createElement('button');
+        nb.type = 'button';
+        nb.className = 'btn btn-gold';
+        nb.style.padding = '12px 28px';
+        nb.innerHTML = (idx === questions.length - 1 ? '查看成绩' : '下一题') + ' <span class="arr">→</span>';
+        nb.addEventListener('click', function(){
+          idx++;
+          if(idx >= questions.length){ renderResult(); } else { renderQ(); }
+        });
+        foot.appendChild(nb);
+        nb.focus();
+      });
+    });
+  }
+
+  function renderResult(){
+    buildDots();
+    document.querySelectorAll('#quizDots i').forEach(function(d,i){ if(i < questions.length) d.className = 'done'; });
+    countEl.textContent = '测验完成';
+    var pct = Math.round(score / questions.length * 100);
+    var badge, desc;
+    if(score === 5){
+      badge = '薪火传承者 · 五星';
+      desc = '全对！大连的红色历史，你已经牢牢装进了心里。';
+    } else if(score >= 4){
+      badge = '薪火传承者 · 四星';
+      desc = '非常棒！再翻看一遍“百年历程”，你就能拿满分。';
+    } else if(score >= 3){
+      badge = '红色寻访者 · 三星';
+      desc = '不错！回到时间线和红色地标，再去认识几段大连往事吧。';
+    } else {
+      badge = '红色新青年 · 一星';
+      desc = '没关系，历史值得反复重温。向上滚动，重新走进百年大连。';
+    }
+    body.innerHTML =
+      '<div class="quiz-result">' +
+        '<div class="qr-ring" style="--p:' + pct + '"><div class="qr-num">' + score + '<small>/' + questions.length + '</small></div></div>' +
+        '<div class="qr-badge">' + badge + '</div>' +
+        '<p class="qr-desc">' + desc + '</p>' +
+        '<button type="button" class="btn btn-gold" id="quizRestart" style="padding:12px 30px">再测一次 <span class="arr">↻</span></button>' +
+      '</div>';
+    document.getElementById('quizRestart').addEventListener('click', function(){
+      idx = 0; score = 0; renderQ();
+    });
+  }
+
+  renderQ();
+})();
+</script>
+</body>
+</html>
